@@ -1,0 +1,12 @@
+{{> layout/header }}
+
+<h1>{{title}}</h1>
+<p>{{content}}</p>
+
+{{#if author}}
+    {{author}}
+{{else}}
+    <p>Annonymus</p>
+{{/if}}
+
+{{> layout/footer }}
